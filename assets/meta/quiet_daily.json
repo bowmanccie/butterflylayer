@@ -1,33 +1,33 @@
 {
   "source": "usccb",
-  "generated_at": "2026-11-30T16:47:47.202Z",
-  "date": "2026-11-30",
-  "weekday": "Monday",
-  "usccb_url": "https://bible.usccb.org/bible/readings/113026.cfm",
-  "feast": "Feast of Saint Andrew, Apostle",
-  "lectionary": "684",
+  "generated_at": "2026-12-01T23:43:04.434Z",
+  "date": "2026-12-01",
+  "weekday": "Tuesday",
+  "usccb_url": "https://bible.usccb.org/bible/readings/120126.cfm",
+  "feast": "Tuesday of the First Week of Advent",
+  "lectionary": "176",
   "liturgical_color": null,
-  "rosary_mysteries": "joyful",
+  "rosary_mysteries": "sorrowful",
   "readings": [
     {
-      "label": "Reading I",
+      "label": "Reading 1",
       "type": "reading",
-      "citation": "Romans 10:9-18"
+      "citation": "Isaiah 11:1-10"
     },
     {
       "label": "Responsorial Psalm",
       "type": "psalm",
-      "citation": "Psalm 19:8, 9, 10, 11"
+      "citation": "Psalm 72:1-2, 7-8, 12-13, 17"
     },
     {
       "label": "Alleluia",
       "type": "alleluia",
-      "citation": "Matthew 4:19"
+      "citation": null
     },
     {
       "label": "Gospel",
       "type": "gospel",
-      "citation": "Matthew 4:18-22"
+      "citation": "Luke 10:21-24"
     }
   ]
 }
