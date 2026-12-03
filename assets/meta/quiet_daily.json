@@ -1,23 +1,23 @@
 {
   "source": "usccb",
-  "generated_at": "2026-12-01T23:43:04.434Z",
-  "date": "2026-12-01",
-  "weekday": "Tuesday",
-  "usccb_url": "https://bible.usccb.org/bible/readings/120126.cfm",
-  "feast": "Tuesday of the First Week of Advent",
-  "lectionary": "176",
+  "generated_at": "2026-12-03T04:49:52.837Z",
+  "date": "2026-12-02",
+  "weekday": "Wednesday",
+  "usccb_url": "https://bible.usccb.org/bible/readings/120226.cfm",
+  "feast": "Wednesday of the First Week of Advent",
+  "lectionary": "177",
   "liturgical_color": null,
-  "rosary_mysteries": "sorrowful",
+  "rosary_mysteries": "glorious",
   "readings": [
     {
       "label": "Reading 1",
       "type": "reading",
-      "citation": "Isaiah 11:1-10"
+      "citation": "Isaiah 25:6-10a"
     },
     {
       "label": "Responsorial Psalm",
       "type": "psalm",
-      "citation": "Psalm 72:1-2, 7-8, 12-13, 17"
+      "citation": "Psalm 23:1-3a, 3b-4, 5, 6"
     },
     {
       "label": "Alleluia",
@@ -27,7 +27,7 @@
     {
       "label": "Gospel",
       "type": "gospel",
-      "citation": "Luke 10:21-24"
+      "citation": "Matthew 15:29-37"
     }
   ]
 }
