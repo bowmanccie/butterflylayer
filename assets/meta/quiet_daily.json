@@ -1,38 +1,33 @@
 {
   "source": "usccb",
-  "generated_at": "2026-12-08T16:33:20.417Z",
-  "date": "2026-12-08",
-  "weekday": "Tuesday",
-  "usccb_url": "https://bible.usccb.org/bible/readings/120826.cfm",
-  "feast": "Solemnity of the Immaculate Conception of the Blessed Virgin Mary",
-  "lectionary": "689",
+  "generated_at": "2026-12-09T18:50:30.481Z",
+  "date": "2026-12-09",
+  "weekday": "Wednesday",
+  "usccb_url": "https://bible.usccb.org/bible/readings/120926.cfm",
+  "feast": "Wednesday of the Second Week of Advent",
+  "lectionary": "183",
   "liturgical_color": null,
-  "rosary_mysteries": "sorrowful",
+  "rosary_mysteries": "glorious",
   "readings": [
     {
       "label": "Reading 1",
       "type": "reading",
-      "citation": "Genesis 3:9-15, 20"
+      "citation": "Isaiah 40:25-31"
     },
     {
       "label": "Responsorial Psalm",
       "type": "psalm",
-      "citation": "Psalm 98:1, 2-3ab, 3cd-4"
-    },
-    {
-      "label": "Reading 2",
-      "type": "reading",
-      "citation": "Ephesians 1:3-6, 11-12"
+      "citation": "Psalm 103:1-2, 3-4, 8 and 10"
     },
     {
       "label": "Alleluia",
       "type": "alleluia",
-      "citation": "See Luke 1:28"
+      "citation": null
     },
     {
       "label": "Gospel",
       "type": "gospel",
-      "citation": "Luke 1:26-38"
+      "citation": "Matthew 11:28-30"
     }
   ]
 }
