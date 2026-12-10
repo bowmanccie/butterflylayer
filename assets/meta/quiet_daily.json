@@ -1,33 +1,33 @@
 {
   "source": "usccb",
-  "generated_at": "2026-12-09T18:50:30.481Z",
-  "date": "2026-12-09",
-  "weekday": "Wednesday",
-  "usccb_url": "https://bible.usccb.org/bible/readings/120926.cfm",
-  "feast": "Wednesday of the Second Week of Advent",
-  "lectionary": "183",
+  "generated_at": "2026-12-10T20:45:16.785Z",
+  "date": "2026-12-10",
+  "weekday": "Thursday",
+  "usccb_url": "https://bible.usccb.org/bible/readings/121026.cfm",
+  "feast": "Thursday of the Second Week of Advent",
+  "lectionary": "184",
   "liturgical_color": null,
-  "rosary_mysteries": "glorious",
+  "rosary_mysteries": "luminous",
   "readings": [
     {
-      "label": "Reading 1",
+      "label": "Reading I",
       "type": "reading",
-      "citation": "Isaiah 40:25-31"
+      "citation": "Isaiah 41:13-20"
     },
     {
       "label": "Responsorial Psalm",
       "type": "psalm",
-      "citation": "Psalm 103:1-2, 3-4, 8 and 10"
+      "citation": "Psalm 145:1 and 9, 10-11, 12-13ab"
     },
     {
       "label": "Alleluia",
       "type": "alleluia",
-      "citation": null
+      "citation": "See Isaiah 45:8"
     },
     {
       "label": "Gospel",
       "type": "gospel",
-      "citation": "Matthew 11:28-30"
+      "citation": "Matthew 11:11-15"
     }
   ]
 }
