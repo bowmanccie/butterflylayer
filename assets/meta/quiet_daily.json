@@ -1,33 +1,38 @@
 {
   "source": "usccb",
-  "generated_at": "2026-12-12T20:37:11.989Z",
-  "date": "2026-12-12",
-  "weekday": "Saturday",
-  "usccb_url": "https://bible.usccb.org/bible/readings/121226.cfm",
-  "feast": "Feast of Our Lady of Guadalupe\n                                                      \n                     [In the Dioceses of the United States]",
-  "lectionary": "690A",
+  "generated_at": "2026-12-13T19:51:01.454Z",
+  "date": "2026-12-13",
+  "weekday": "Sunday",
+  "usccb_url": "https://bible.usccb.org/bible/readings/121326.cfm",
+  "feast": "Third Sunday of Advent",
+  "lectionary": "8",
   "liturgical_color": null,
-  "rosary_mysteries": "joyful",
+  "rosary_mysteries": "glorious",
   "readings": [
     {
       "label": "Reading 1",
       "type": "reading",
-      "citation": "Zechariah 2:14-17"
+      "citation": "Isaiah 61:1-2a, 10-11"
     },
     {
       "label": "Responsorial Psalm",
       "type": "psalm",
-      "citation": "Judith 13:18bcde, 19"
+      "citation": "Luke 1:46-48, 49-50, 53-54"
+    },
+    {
+      "label": "Reading 2",
+      "type": "reading",
+      "citation": "1 Thessalonians 5:16-24"
     },
     {
       "label": "Alleluia",
       "type": "alleluia",
-      "citation": null
+      "citation": "Isaiah 61:1 (cited in Luke 4:18)"
     },
     {
       "label": "Gospel",
       "type": "gospel",
-      "citation": "Luke 1:26-38"
+      "citation": "John 1:6-8, 19-28"
     }
   ]
 }
