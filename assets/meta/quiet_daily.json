@@ -1,38 +1,33 @@
 {
   "source": "usccb",
-  "generated_at": "2026-12-13T19:51:01.454Z",
-  "date": "2026-12-13",
-  "weekday": "Sunday",
-  "usccb_url": "https://bible.usccb.org/bible/readings/121326.cfm",
-  "feast": "Third Sunday of Advent",
-  "lectionary": "8",
+  "generated_at": "2026-12-14T22:20:07.571Z",
+  "date": "2026-12-14",
+  "weekday": "Monday",
+  "usccb_url": "https://bible.usccb.org/bible/readings/121426.cfm",
+  "feast": "Memorial of Saint John of the Cross, Priest and Doctor of the Church",
+  "lectionary": "187",
   "liturgical_color": null,
-  "rosary_mysteries": "glorious",
+  "rosary_mysteries": "joyful",
   "readings": [
     {
       "label": "Reading 1",
       "type": "reading",
-      "citation": "Isaiah 61:1-2a, 10-11"
+      "citation": "Numbers 24:2-7, 15-17a"
     },
     {
       "label": "Responsorial Psalm",
       "type": "psalm",
-      "citation": "Luke 1:46-48, 49-50, 53-54"
-    },
-    {
-      "label": "Reading 2",
-      "type": "reading",
-      "citation": "1 Thessalonians 5:16-24"
+      "citation": "Psalm 25:4-5ab, 6 and 7bc, 8-9"
     },
     {
       "label": "Alleluia",
       "type": "alleluia",
-      "citation": "Isaiah 61:1 (cited in Luke 4:18)"
+      "citation": "Psalm 85:8"
     },
     {
       "label": "Gospel",
       "type": "gospel",
-      "citation": "John 1:6-8, 19-28"
+      "citation": "Matthew 21:23-27"
     }
   ]
 }
