@@ -1,33 +1,33 @@
 {
   "source": "usccb",
-  "generated_at": "2026-12-16T01:02:19.181Z",
-  "date": "2026-12-15",
-  "weekday": "Tuesday",
-  "usccb_url": "https://bible.usccb.org/bible/readings/121526.cfm",
-  "feast": "Tuesday of the Third Week of Advent",
-  "lectionary": "188",
+  "generated_at": "2026-12-16T15:54:55.478Z",
+  "date": "2026-12-16",
+  "weekday": "Wednesday",
+  "usccb_url": "https://bible.usccb.org/bible/readings/121626.cfm",
+  "feast": "Wednesday of the Third Week of Advent",
+  "lectionary": "189",
   "liturgical_color": null,
-  "rosary_mysteries": "sorrowful",
+  "rosary_mysteries": "glorious",
   "readings": [
     {
-      "label": "Reading I",
+      "label": "Reading 1",
       "type": "reading",
-      "citation": "Zephaniah 3:1-2, 9-13"
+      "citation": "Isaiah 45:6c-8, 18, 21c-25"
     },
     {
       "label": "Responsorial Psalm",
       "type": "psalm",
-      "citation": "Psalm 34:2-3, 6-7, 17-18, 19 and 23"
+      "citation": "Psalm 85:9ab, 10, 11-12, 13-14"
     },
     {
       "label": "Alleluia",
       "type": "alleluia",
-      "citation": null
+      "citation": "See Isaiah 40:9-10"
     },
     {
       "label": "Gospel",
       "type": "gospel",
-      "citation": "Matthew 21:28-32"
+      "citation": "Luke 7:18b-23"
     }
   ]
 }
