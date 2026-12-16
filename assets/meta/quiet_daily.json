@@ -1,33 +1,33 @@
 {
   "source": "usccb",
-  "generated_at": "2026-12-14T22:20:07.571Z",
-  "date": "2026-12-14",
-  "weekday": "Monday",
-  "usccb_url": "https://bible.usccb.org/bible/readings/121426.cfm",
-  "feast": "Memorial of Saint John of the Cross, Priest and Doctor of the Church",
-  "lectionary": "187",
+  "generated_at": "2026-12-16T01:02:19.181Z",
+  "date": "2026-12-15",
+  "weekday": "Tuesday",
+  "usccb_url": "https://bible.usccb.org/bible/readings/121526.cfm",
+  "feast": "Tuesday of the Third Week of Advent",
+  "lectionary": "188",
   "liturgical_color": null,
-  "rosary_mysteries": "joyful",
+  "rosary_mysteries": "sorrowful",
   "readings": [
     {
-      "label": "Reading 1",
+      "label": "Reading I",
       "type": "reading",
-      "citation": "Numbers 24:2-7, 15-17a"
+      "citation": "Zephaniah 3:1-2, 9-13"
     },
     {
       "label": "Responsorial Psalm",
       "type": "psalm",
-      "citation": "Psalm 25:4-5ab, 6 and 7bc, 8-9"
+      "citation": "Psalm 34:2-3, 6-7, 17-18, 19 and 23"
     },
     {
       "label": "Alleluia",
       "type": "alleluia",
-      "citation": "Psalm 85:8"
+      "citation": null
     },
     {
       "label": "Gospel",
       "type": "gospel",
-      "citation": "Matthew 21:23-27"
+      "citation": "Matthew 21:28-32"
     }
   ]
 }
