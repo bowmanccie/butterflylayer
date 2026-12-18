@@ -1,23 +1,23 @@
 {
   "source": "usccb",
-  "generated_at": "2026-12-17T11:35:57.186Z",
-  "date": "2026-12-17",
-  "weekday": "Thursday",
-  "usccb_url": "https://bible.usccb.org/bible/readings/121726.cfm",
-  "feast": "Thursday of the Third Week of Advent",
-  "lectionary": "193",
+  "generated_at": "2026-12-18T11:11:06.901Z",
+  "date": "2026-12-18",
+  "weekday": "Friday",
+  "usccb_url": "https://bible.usccb.org/bible/readings/121826.cfm",
+  "feast": "Friday of the Third Week of Advent",
+  "lectionary": "194",
   "liturgical_color": null,
-  "rosary_mysteries": "luminous",
+  "rosary_mysteries": "sorrowful",
   "readings": [
     {
       "label": "Reading 1",
       "type": "reading",
-      "citation": "Genesis 49:2, 8-10"
+      "citation": "Jeremiah 23:5-8"
     },
     {
       "label": "Responsorial Psalm",
       "type": "psalm",
-      "citation": "Psalm 72:1-2, 3-4ab, 7-8, 17"
+      "citation": "Psalm 72:1-2, 12-13, 18-19"
     },
     {
       "label": "Alleluia",
@@ -27,7 +27,7 @@
     {
       "label": "Gospel",
       "type": "gospel",
-      "citation": "Matthew 1:1-17"
+      "citation": "Matthew 1:18-25"
     }
   ]
 }
