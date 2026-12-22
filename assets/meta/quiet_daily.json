@@ -1,23 +1,23 @@
 {
   "source": "usccb",
-  "generated_at": "2026-12-21T12:52:26.539Z",
-  "date": "2026-12-21",
-  "weekday": "Monday",
-  "usccb_url": "https://bible.usccb.org/bible/readings/122126.cfm",
-  "feast": "Monday of the Fourth Week of Advent",
-  "lectionary": "197",
+  "generated_at": "2026-12-22T12:34:59.435Z",
+  "date": "2026-12-22",
+  "weekday": "Tuesday",
+  "usccb_url": "https://bible.usccb.org/bible/readings/122226.cfm",
+  "feast": "Tuesday of the Fourth Week of Advent",
+  "lectionary": "198",
   "liturgical_color": null,
-  "rosary_mysteries": "joyful",
+  "rosary_mysteries": "sorrowful",
   "readings": [
     {
       "label": "Reading 1",
       "type": "reading",
-      "citation": "Song of Songs 2:8-14"
+      "citation": "1 Samuel 1:24-28"
     },
     {
       "label": "Responsorial Psalm",
       "type": "psalm",
-      "citation": "Psalm 33:2-3, 11-12, 20-21"
+      "citation": "1 Samuel 2:1, 4-5, 6-7, 8abcd"
     },
     {
       "label": "Alleluia",
@@ -27,7 +27,7 @@
     {
       "label": "Gospel",
       "type": "gospel",
-      "citation": "Luke 1:39-45"
+      "citation": "Luke 1:46-56"
     }
   ]
 }
