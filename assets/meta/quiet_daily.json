@@ -1,23 +1,23 @@
 {
   "source": "usccb",
-  "generated_at": "2026-12-23T12:10:53.054Z",
-  "date": "2026-12-23",
-  "weekday": "Wednesday",
-  "usccb_url": "https://bible.usccb.org/bible/readings/122326.cfm",
-  "feast": "Wednesday of the Fourth Week of Advent",
-  "lectionary": "199",
+  "generated_at": "2026-12-24T12:19:37.555Z",
+  "date": "2026-12-24",
+  "weekday": "Thursday",
+  "usccb_url": "https://bible.usccb.org/bible/readings/122426.cfm",
+  "feast": "Thursday of the Fourth Week of Advent\n                                                      \n                    Mass in the Morning",
+  "lectionary": "200",
   "liturgical_color": null,
-  "rosary_mysteries": "glorious",
+  "rosary_mysteries": "luminous",
   "readings": [
     {
       "label": "Reading 1",
       "type": "reading",
-      "citation": "Malachi 3:1-4, 23-24"
+      "citation": "2 Samuel 7:1-5, 8b-12, 14a, 16"
     },
     {
       "label": "Responsorial Psalm",
       "type": "psalm",
-      "citation": "Psalm 25:4-5ab, 8-9, 10 and 14"
+      "citation": "Psalm 89:2-3, 4-5, 27 and 29"
     },
     {
       "label": "Alleluia",
@@ -27,7 +27,7 @@
     {
       "label": "Gospel",
       "type": "gospel",
-      "citation": "Luke 1:57-66"
+      "citation": "Luke 1:67-79"
     }
   ]
 }
