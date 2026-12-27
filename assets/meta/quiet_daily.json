@@ -1,33 +1,38 @@
 {
   "source": "usccb",
-  "generated_at": "2026-12-26T11:36:39.797Z",
-  "date": "2026-12-26",
-  "weekday": "Saturday",
-  "usccb_url": "https://bible.usccb.org/bible/readings/122626.cfm",
-  "feast": "Feast of Saint Stephen, First Martyr",
-  "lectionary": "696",
+  "generated_at": "2026-12-27T11:42:56.925Z",
+  "date": "2026-12-27",
+  "weekday": "Sunday",
+  "usccb_url": "https://bible.usccb.org/bible/readings/122726.cfm",
+  "feast": null,
+  "lectionary": "17",
   "liturgical_color": null,
-  "rosary_mysteries": "joyful",
+  "rosary_mysteries": "glorious",
   "readings": [
     {
       "label": "Reading 1",
       "type": "reading",
-      "citation": "Acts 6:8-10; 7:54-59"
+      "citation": "Sirach 3:2-6, 12-14"
     },
     {
       "label": "Responsorial Psalm",
       "type": "psalm",
-      "citation": "Psalm 31:3cd-4, 6 and 8ab, 16bc and 17"
+      "citation": "Psalm 128:1-2, 3, 4-5."
+    },
+    {
+      "label": "Reading 2",
+      "type": "reading",
+      "citation": "Colossians 3:12-21"
     },
     {
       "label": "Alleluia",
       "type": "alleluia",
-      "citation": "Psalm 118:26a, 27a"
+      "citation": "Colossians 3:15a, 16a"
     },
     {
       "label": "Gospel",
       "type": "gospel",
-      "citation": "Matthew 10:17-22"
+      "citation": "Luke 2:22-40"
     }
   ]
 }
