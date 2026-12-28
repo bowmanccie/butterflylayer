@@ -1,38 +1,33 @@
 {
   "source": "usccb",
-  "generated_at": "2026-12-27T11:42:56.925Z",
-  "date": "2026-12-27",
-  "weekday": "Sunday",
-  "usccb_url": "https://bible.usccb.org/bible/readings/122726.cfm",
-  "feast": null,
-  "lectionary": "17",
+  "generated_at": "2026-12-28T14:05:39.201Z",
+  "date": "2026-12-28",
+  "weekday": "Monday",
+  "usccb_url": "https://bible.usccb.org/bible/readings/122826.cfm",
+  "feast": "Feast of the Holy Innocents, Martyrs",
+  "lectionary": "698",
   "liturgical_color": null,
-  "rosary_mysteries": "glorious",
+  "rosary_mysteries": "joyful",
   "readings": [
     {
       "label": "Reading 1",
       "type": "reading",
-      "citation": "Sirach 3:2-6, 12-14"
+      "citation": "1 John 1:5—2:2"
     },
     {
       "label": "Responsorial Psalm",
       "type": "psalm",
-      "citation": "Psalm 128:1-2, 3, 4-5."
+      "citation": "Psalm 124:2-3, 4-5, 7cd-8"
     },
     {
-      "label": "Reading 2",
-      "type": "reading",
-      "citation": "Colossians 3:12-21"
-    },
-    {
-      "label": "Alleluia",
+      "label": "Alleluia See",
       "type": "alleluia",
-      "citation": "Colossians 3:15a, 16a"
+      "citation": null
     },
     {
       "label": "Gospel",
       "type": "gospel",
-      "citation": "Luke 2:22-40"
+      "citation": "Matthew 2:13-18"
     }
   ]
 }
