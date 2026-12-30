@@ -1,33 +1,33 @@
 {
   "source": "usccb",
-  "generated_at": "2026-12-29T13:27:03.087Z",
-  "date": "2026-12-29",
-  "weekday": "Tuesday",
-  "usccb_url": "https://bible.usccb.org/bible/readings/122926.cfm",
+  "generated_at": "2026-12-30T12:44:15.691Z",
+  "date": "2026-12-30",
+  "weekday": "Wednesday",
+  "usccb_url": "https://bible.usccb.org/bible/readings/123026.cfm",
   "feast": null,
-  "lectionary": "202",
+  "lectionary": "203",
   "liturgical_color": null,
-  "rosary_mysteries": "sorrowful",
+  "rosary_mysteries": "glorious",
   "readings": [
     {
       "label": "Reading 1",
       "type": "reading",
-      "citation": "1 John 2:3-11"
+      "citation": "1 John 2:12-17"
     },
     {
       "label": "Responsorial Psalm",
       "type": "psalm",
-      "citation": "Psalm 96:1-2a, 2b-3, 5b-6"
+      "citation": "Psalm 96:7-8a, 8b-9, 10"
     },
     {
       "label": "Alleluia",
       "type": "alleluia",
-      "citation": "Luke 2:32"
+      "citation": null
     },
     {
       "label": "Gospel",
       "type": "gospel",
-      "citation": "Luke 2:22-35"
+      "citation": "Luke 2:36-40"
     }
   ]
 }
